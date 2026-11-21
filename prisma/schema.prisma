@@ -1,0 +1,15 @@
+// Prisma স্কিমা কনফিগারেশন ফাইল
+// প্রিজমার ক্লায়েন্ট জেনারেটরের কনফিগারেশন
+
+generator client {
+  // Prisma Client ব্যবহারের জন্য প্রোভাইডার
+  provider = "prisma-client"
+  // জেনারেট করা টাইপস্ক্রিপ্ট ক্লায়েন্ট ফাইলের আউটপুট লোকেশন
+  output   = "../src/generated/prisma"
+}
+
+// ডাটাবেস সংযোগ কনফিগারেশন
+datasource db {
+  // ডাটাবেসের ধরন (PostgreSQL)
+  provider = "postgresql"
+}
